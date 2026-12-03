@@ -1,1 +1,4 @@
-[![Charlsdarbz's GitHub stats](https://github-stats-extended.vercel.app/api?username=Charlsdarbz)](https://github.com/stats-organization/github-stats-extended)
+I Develop Minecraft Plugins, Games (learning),  and Minecraft Mods.
+
+If you need to contact me Message on discord:
+- @Darbz#6425
