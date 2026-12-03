@@ -1,4 +1,4 @@
-I Develop Minecraft Plugins, Minecraft Mods and learning Game development.
+I Develop Minecraft Plugins, Minecraft Mods and learning Game development (Godot).
 
 If you need to contact me Message on discord:
 - @Darbz#6425
