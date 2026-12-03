@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hey, I'm <span style="color:#7C3AED;">Darbz</span> 👋
+  Hello, I'm <span style="color:#7C3AED;">Darbz</span>
 </h1>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ---
 
-<h2 align="center">⚡ About Me</h2>
+<h2 align="center">(!) About Me</h2>
 
 <p align="center">
   I develop Minecraft plugins and mods, while expanding my skills
@@ -26,9 +26,7 @@
   and learning new things.
 </p>
 
-<h2 align="center">💻 Languages & Technologies</h2>
-
-<h3 align="center">Languages I Work With</h3>
+<h2 align="center">💻Languages I Work With 🤓</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
