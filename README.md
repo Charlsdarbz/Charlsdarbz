@@ -43,7 +43,3 @@
 </p>
 
 ---
-
-<p align="center">
-  <i>Always building. Always learning.</i>
-</p>
